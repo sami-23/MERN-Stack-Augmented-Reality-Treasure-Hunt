@@ -1,0 +1,17 @@
+{
+  "name": "client",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@react-three/fiber": "^7.0.5",
+    "@react-three/drei": "^4.0.3",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-scripts": "4.0.3",
+    "axios": "^0.21.1",
+    "aframe": "^1.2.0"
+  },
+  "scripts": {
+    "start": "react-scripts start"
+  }
+}
